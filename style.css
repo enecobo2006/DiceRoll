@@ -1,0 +1,17 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+#myButton{
+    margin: 20px auto;
+    display: block;
+    text-align: center;
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 5px;
+}
+#myLabel{
+    margin: 20px auto;
+    display: block;
+     font-size: 3em;
+}
